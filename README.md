@@ -10,38 +10,57 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+1.First we should open the fusion 360,then select new to create a new project.
+2.We should select the view as front or top or which view we want.
+3.Then click create sketch to start our project
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="1071" height="702" alt="image" src="https://github.com/user-attachments/assets/75af905b-7fec-426f-af8c-159252ffd04a" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+4.Draw the base rectangular portion using the Line tool according to the given dimensions.
+5. Set the overall length of the base as 420 mm and the width as 150 mm using the Sketch
+Dimension (D) tool.
+6. Draw the two side circular portions using the Arc tool and provide the radius of R60 mm.
+7. Use the Circle tool to create the two side holes with a diameter of Ø40 mm.
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+<img width="1036" height="615" alt="image" src="https://github.com/user-attachments/assets/c385be91-e8ed-4ed9-9e95-81b28374a064" />
 
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+8. Draw the centre circular hole with a diameter of Ø20 mm and position it according to the
+given dimensions.
+9. Create the raised curved portion at the centre using the Arc tool and set its radius as R110
+mm.
+10. Draw the rectangular opening at the bottom centre using the Line tool and apply the
+dimensions of 120 mm width and 60 mm height.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+<img width="1047" height="581" alt="image" src="https://github.com/user-attachments/assets/96e7f2e5-b9da-415e-8109-96f7f3bc3335" />
+
+
+11. Complete the front profile by maintaining the base thickness of 30 mm and overall height of
+110 mm.
+12. Check the top view, front view and right view to ensure that all the dimensions are correctly
+applied.
+
+<img width="1027" height="605" alt="image" src="https://github.com/user-attachments/assets/37fa223e-08e0-45aa-932b-3964e12244c4" />
+
+13. Finish the sketch and use the Extrude tool to provide the required width of 150 mm.
+14. Use the Extrude Cut tool wherever necessary to create the required holes and openings
+
+<img width="1032" height="552" alt="image" src="https://github.com/user-attachments/assets/dbfd79a3-92e0-42b5-b667-5ffb89fd48f2" />
+
+15. Check the final 3D model with the given drawing and save the completed design.
+Sketch:
+
+
+<img width="793" height="566" alt="image" src="https://github.com/user-attachments/assets/62705dcb-397d-44a6-82cb-ebf10713747a" />
+
 
 ## OUTPUT:
+
+
+<img width="988" height="697" alt="image" src="https://github.com/user-attachments/assets/ccdb75b2-1b2f-4456-ba14-bc55ccc79ee2" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
